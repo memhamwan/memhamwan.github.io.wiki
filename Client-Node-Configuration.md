@@ -1,0 +1,1 @@
+1. [Follow the HamWAN.org Steps](http://hamwan.org/Standards/Network%20Engineering/Client%20Node%20Configuration.html)
