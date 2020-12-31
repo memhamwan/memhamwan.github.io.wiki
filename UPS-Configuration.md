@@ -23,6 +23,10 @@ There's a standard configuration that we use, however given the nature of them t
 
 # Network
 
+## Console
+
+- Disable fully
+
 ## SNMP
 
 - Enable v1
