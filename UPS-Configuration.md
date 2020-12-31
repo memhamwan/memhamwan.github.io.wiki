@@ -1,6 +1,12 @@
 We tend to use APC UPSes with the network line cards. The 1500 VA models are good fits for our usages.
 
-There's a standard configuration that we use, however given the nature of them they must be manually configured via the GUI. Below are the standards that we typically use:
+There's a standard configuration that we use, however given the nature of them they must be manually configured via the GUI. Below are the standards that we typically use the settings below.
+
+# General
+
+## Mode
+
+- Set it to synchronize with an NTP server, value `ntp.memhamwan.net` for both primary and secondary; UTC-6 CT timezone; check the box for update now
 
 # Notification
 
