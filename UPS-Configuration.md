@@ -7,6 +7,7 @@ There's a standard configuration that we use, however given the nature of them t
 ## Mode
 
 - Set it to synchronize with an NTP server, value `ntp.memhamwan.net` for both primary and secondary; UTC-6 CT timezone; check the box for update now
+- Set DNS to use our on-network DNS server, 44.34.128.190
 
 # Notification
 
