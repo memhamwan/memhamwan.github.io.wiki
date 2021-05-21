@@ -28,6 +28,10 @@ This document represents the plan for MemHamWAN's participation in the 2021 join
 
 - Ryan will bring his 20' camper trailer to provide shelter and relief from heat
 - Ryan will bring his 15 m tower; this will house a 30 db grid dish antenna to connect to HIL
-- Ryan will bring a wireless access point, harddig case with a rackmount switch
+- Ryan will bring a wireless access point, harddig case with a rackmount switch, and his personal computer
+- Ryan will bring a promotional banner
+- Ryan will bring a table, [flyers](https://drive.google.com/file/d/0B5bOWq7wWSscT3pRZTd5cVRGUjg/view?usp=sharing)
 
-# 
+# Giveaways
+
+*Should we 3D print PL-259 and SO-239 covers, perhaps with MemHamWAN branding? Those could be given away as tchotchkes.
